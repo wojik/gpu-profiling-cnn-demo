@@ -1,0 +1,15 @@
+# Środowisko wirtualne i cache Pythona
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Surowe pliki tymczasowe profilera i wideo (wideo idzie do Releases)
+profiles/*.qdstrm
+*.mp4
+*.mkv
+
+# Pliki edytorów i systemu
+.vscode/
+.idea/
+.DS_Store
