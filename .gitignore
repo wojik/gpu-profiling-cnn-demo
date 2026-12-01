@@ -13,3 +13,6 @@ profiles/*.qdstrm
 .vscode/
 .idea/
 .DS_Store
+
+profiles/*.sqlite
+profiles/*.ncu-repz
