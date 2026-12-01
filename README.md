@@ -54,7 +54,10 @@ Porównanie dwóch implementacji tego samego modelu `SimpleCNN` (`3x Conv2d + Ba
 | Rozmiar danych tensora | `4 B` / wartość | `2 B` / wartość (`-50%` ruchu w pamięci) | Mniejsza presja na `L2 Cache` |
 | Jednostki wykonawcze | Tensor Cores (`TF32`) / FP32 | **Tensor Cores (`FP16`)** | Szybsze karmienie jednostek SM |
 
+## Analiza kernela w Nsight Compute (baseline)
 ![Analiza kernela w Nsight Compute (baseline)](docs/ncu-results-baseline.png)
+
+## Analiza kernela w Nsight Compute (optimized)
 ![Analiza kernela w Nsight Compute (optimized)](docs/ncu-results-optimized.png)
 
 ---
