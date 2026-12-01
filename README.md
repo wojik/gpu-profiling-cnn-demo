@@ -43,7 +43,7 @@ Porównanie dwóch implementacji tego samego modelu `SimpleCNN` (`3x Conv2d + Ba
 | Liczba wątków procesu | `9` | `14` (4 workery + `pt_data_pin`) | Równoległy transfer H2D |
 | Synchronizacja `cudaStreamSynchronize` | Po każdym batchu (`~115 ms`) | Raz na koniec epoki | Eliminacja przestojów CPU |
 
-![Porównanie osi czasu w Nsight Systems](docs/nsys_comparison.png)
+![Porównanie osi czasu w Nsight Systems](docs/nsys-results.png)
 
 ### 2. Analiza mikro (Nsight Compute — warstwa `Conv2d`)
 
@@ -54,7 +54,8 @@ Porównanie dwóch implementacji tego samego modelu `SimpleCNN` (`3x Conv2d + Ba
 | Rozmiar danych tensora | `4 B` / wartość | `2 B` / wartość (`-50%` ruchu w pamięci) | Mniejsza presja na `L2 Cache` |
 | Jednostki wykonawcze | Tensor Cores (`TF32`) / FP32 | **Tensor Cores (`FP16`)** | Szybsze karmienie jednostek SM |
 
-![Analiza kernela w Nsight Compute](docs/ncu_comparison.png)
+![Analiza kernela w Nsight Compute (baseline)](docs/ncu-results-baseline.png)
+![Analiza kernela w Nsight Compute (optimized)](docs/ncu-results-optimized.png)
 
 ---
 
